@@ -128,6 +128,10 @@ Thanks a bunch! 😊</body>";
         }
     }
 
+    public function form(){
+        $this->view('asana');
+    }
+
     private function asanaPost(string $url, array $data): array
     {
         $ch = curl_init();
